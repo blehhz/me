@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0c">
+  <meta name="description" content="Gordy's portfolio — computer science student exploring Linux, systems programming, cybersecurity, and cloud engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gordy — Systems-minded developer">
+  <meta property="og:description" content="Building, breaking, learning, and understanding what happens under the hood.">
+  <meta property="og:image" content="assets/social-preview.png">
+  <title>Gordy — Systems-minded developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Gordy home">
+      <span class="brand-mark">g<span>.</span></span>
+      <span class="brand-name">gordy<span class="muted">/dev</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">about</a>
+      <a href="#work">projects</a>
+      <a href="#focus">focus</a>
+      <a class="nav-contact" href="#contact">let's connect <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> COMPUTER SCIENCE STUDENT <span class="eyebrow-divider">/</span> ALWAYS CURIOUS</div>
+        <h1>Exploring what<br>happens <span class="accent-text">under</span><br>the hood<span class="accent-text">.</span></h1>
+        <p class="hero-lede">Hey, I'm <strong>Gordy</strong> — a CS student who likes Linux, building useful tools, and understanding how systems work from the inside out.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/blehhz" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><span class="meta-symbol">⌘</span> Linux enthusiast</span>
+          <span><span class="meta-symbol">⌁</span> Learning by building</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Decorative terminal showing Gordy's interests">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="terminal-card">
+          <div class="terminal-topbar">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span class="terminal-title">gordy@archlinux: ~</span>
+            <span class="terminal-menu">•••</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line"><span class="prompt">❯</span> <span class="command">whoami</span></div>
+            <div class="terminal-output">gordy</div>
+            <div class="terminal-line spacer-line"><span class="prompt">❯</span> <span class="command">cat /etc/interests</span></div>
+            <div class="terminal-output output-list">
+              <span>01 <b>linux & systems</b></span>
+              <span>02 <b>cybersecurity</b></span>
+              <span>03 <b>cloud engineering</b></span>
+              <span>04 <b>building things</b></span>
+            </div>
+            <div class="terminal-line spacer-line"><span class="prompt">❯</span> <span class="command">echo $CURRENT_PROJECT</span></div>
+            <div class="terminal-output project-output">sysm <span class="mini-status">● in progress</span></div>
+            <div class="terminal-line cursor-line"><span class="prompt">❯</span><span class="cursor-block"></span></div>
+          </div>
+          <div class="terminal-footer"><span>UTF-8</span><span>zsh</span><span>100% ▴</span></div>
+        </div>
+        <div class="visual-caption"><span class="caption-line"></span> A LITTLE TERMINAL, A LOT OF CURIOSITY</div>
+        <div class="hero-index">01 <span>/</span> 04</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <div class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track">
+        <span>LINUX</span><b>✳</b><span>SYSTEMS</span><b>✳</b><span>PYTHON</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>CLOUD</span><b>✳</b>
+        <span>LINUX</span><b>✳</b><span>SYSTEMS</span><b>✳</b><span>PYTHON</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>CLOUD</span><b>✳</b>
+      </div>
+    </div>
+
+    <section class="about section-shell section-spacing" id="about">
+      <div class="section-kicker"><span>01</span> / ABOUT</div>
+      <div class="about-grid">
+        <div>
+          <h2 class="section-heading">Curiosity,<br><span class="accent-text">compiled.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">I enjoy getting close to the machine — exploring Linux, experimenting with my setup, and writing code that helps me understand the layers beneath the interface.</p>
+          <p>I'm currently studying computer science and growing my skills through hands-on projects. My setup runs Arch Linux with Hyprland, and my learning path is taking me deeper into systems, cybersecurity, and cloud engineering.</p>
+          <div class="about-signoff"><span class="signoff-rule"></span><span>Learn it. Build it. Understand it.</span></div>
+        </div>
+      </div>
+      <div class="principles-grid">
+        <article class="principle-card">
+          <span class="principle-number">01 / MINDSET</span>
+          <div class="principle-icon">⌘</div>
+          <h3>Understand the why</h3>
+          <p>Not just which command to run — what it does and why it works.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-number">02 / PROCESS</span>
+          <div class="principle-icon">↗</div>
+          <h3>Learn by building</h3>
+          <p>Turn questions and experiments into small, practical projects.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-number">03 / DIRECTION</span>
+          <div class="principle-icon">◎</div>
+          <h3>Stay curious</h3>
+          <p>Keep exploring systems, security, infrastructure, and everything between.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-shell section-spacing" id="work">
+      <div class="section-topline">
+        <div class="section-kicker"><span>02</span> / SELECTED WORK</div>
+        <span class="section-aside">A work in progress is still progress.</span>
+      </div>
+      <div class="work-heading-row">
+        <h2 class="section-heading">Things I'm<br><span class="accent-text">working on.</span></h2>
+        <p class="work-intro">A collection of experiments, tools, and projects built while learning by doing.</p>
+      </div>
+
+      <article class="project-card">
+        <div class="project-art">
+          <div class="project-art-top"><span>SYS / MONITOR</span><span>PYTHON&nbsp;&nbsp;·&nbsp;&nbsp;LINUX</span></div>
+          <div class="monitor-window">
+            <div class="monitor-header"><span><i></i> sysm</span><span class="monitor-header-right">SYSTEM OVERVIEW</span></div>
+            <div class="monitor-content">
+              <div class="monitor-label">SYSTEM INFORMATION</div>
+              <div class="monitor-row"><span>OS / KERNEL</span><span class="monitor-value">DETECTED <em>↗</em></span></div>
+              <div class="monitor-row"><span>CPU</span><div class="bar-track"><i class="bar-fill fill-one"></i></div></div>
+              <div class="monitor-row"><span>MEMORY</span><div class="bar-track"><i class="bar-fill fill-two"></i></div></div>
+              <div class="monitor-row"><span>STORAGE</span><div class="bar-track"><i class="bar-fill fill-three"></i></div></div>
+              <div class="monitor-foot"><span>UPTIME · CPU · RAM · DISK</span><span class="monitor-live"><i></i> COLLECTING DATA</span></div>
+            </div>
+          </div>
+          <div class="project-art-bottom"><span>TOOLS FOR THE TERMINAL</span><span>001 — 001</span></div>
+          <div class="art-grid" aria-hidden="true"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-overline"><span class="project-number">01</span><span class="project-status"><i></i> IN DEVELOPMENT</span></div>
+          <h3>sysm<span class="accent-text">.</span></h3>
+          <p class="project-description">A Linux system monitor tool. The project is built in Python and currently gathers information about the operating system, kernel, uptime, CPU, memory, swap, and storage devices.</p>
+          <div class="tag-list"><span>Python</span><span>Linux</span><span>System information</span></div>
+          <a class="project-link" href="https://github.com/blehhz/sysm" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <div class="more-projects"><span class="more-line"></span><span>MORE EXPERIMENTS TO COME</span><span class="more-line"></span></div>
+    </section>
+
+    <section class="focus section-shell section-spacing" id="focus">
+      <div class="section-topline">
+        <div class="section-kicker"><span>03</span> / CURRENT FOCUS</div>
+        <span class="section-aside">The map, not the destination.</span>
+      </div>
+      <h2 class="section-heading">Areas I'm <span class="accent-text">exploring.</span></h2>
+      <div class="focus-list">
+        <article class="focus-row">
+          <span class="focus-index">01</span>
+          <div class="focus-main"><h3>Linux & systems</h3><p>Operating systems, command-line tools, system internals, and understanding the machine.</p></div>
+          <span class="focus-arrow">↗</span>
+        </article>
+        <article class="focus-row">
+          <span class="focus-index">02</span>
+          <div class="focus-main"><h3>Cybersecurity</h3><p>Learning how systems fail, how to reason about risk, and how to build more secure software.</p></div>
+          <span class="focus-arrow">↗</span>
+        </article>
+        <article class="focus-row">
+          <span class="focus-index">03</span>
+          <div class="focus-main"><h3>Cloud engineering</h3><p>Exploring infrastructure, deployment, networking, and the building blocks of cloud platforms.</p></div>
+          <span class="focus-arrow">↗</span>
+        </article>
+      </div>
+      <p class="focus-note"><span class="pulse-dot"></span> These are active learning interests — I'm building the foundations one experiment at a time.</p>
+    </section>
+
+    <section class="contact section-shell section-spacing" id="contact">
+      <div class="contact-panel">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="section-kicker"><span>04</span> / SAY HELLO</div>
+        <div class="contact-content">
+          <div>
+            <h2 class="section-heading">Have a good<br><span class="accent-text"> rabbit hole?</span></h2>
+            <p class="contact-copy">I'm always up for interesting projects, useful tools, and conversations about tech. Find me on GitHub.</p>
+          </div>
+          <a class="button button-primary contact-button" href="https://github.com/blehhz" target="_blank" rel="noreferrer">Connect on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-decoration">LET'S BUILD SOMETHING USEFUL<span>_</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">g<span>.</span></span><span class="brand-name">gordy<span class="muted">/dev</span></span></a>
+    <span class="footer-note">BUILT WITH CURIOSITY <span class="accent-text">✳</span></span>
+    <div class="footer-links"><a href="https://github.com/blehhz" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="#home">BACK TO TOP ↑</a></div>
+    <span class="copyright">© <span id="year">2026</span> GORDY</span>
+  </footer>
+</body>
+</html>
